@@ -73,27 +73,27 @@
 			"palette": [
 				{
 					"color": "#FFFFFF",
-					"name": "Color 1",
+					"name": "White",
 					"slug": "theme-1"
 				},
 				{
-					"color": "#EEEEEE",
-					"name": "Color 2",
+					"color": "#fcfaf7",
+					"name": "Cream",
 					"slug": "theme-2"
 				},
 				{
-					"color": "#BBBBBB",
-					"name": "Color 3",
+					"color": "#9d866d",
+					"name": "Gold",
 					"slug": "theme-3"
 				},
 				{
-					"color": "#1E1E1E",
-					"name": "Color 4",
+					"color": "#2c2c2c",
+					"name": "Dark Grey",
 					"slug": "theme-4"
 				},
 				{
-					"color": "#000000",
-					"name": "Color 5",
+					"color": "#121212",
+					"name": "Near Black",
 					"slug": "theme-5"
 				}
 			]
@@ -208,30 +208,6 @@
 						},
 						{
 							"fontFamily": "\"EB Garamond\"",
-							"fontStyle": "normal",
-							"fontWeight": "600",
-							"src": [
-								"file:./assets/fonts/eb-garamond/eb-garamond-600-normal.woff2"
-							]
-						},
-						{
-							"fontFamily": "\"EB Garamond\"",
-							"fontStyle": "normal",
-							"fontWeight": "700",
-							"src": [
-								"file:./assets/fonts/eb-garamond/eb-garamond-700-normal.woff2"
-							]
-						},
-						{
-							"fontFamily": "\"EB Garamond\"",
-							"fontStyle": "normal",
-							"fontWeight": "800",
-							"src": [
-								"file:./assets/fonts/eb-garamond/eb-garamond-800-normal.woff2"
-							]
-						},
-						{
-							"fontFamily": "\"EB Garamond\"",
 							"fontStyle": "italic",
 							"fontWeight": "400",
 							"src": [
@@ -241,39 +217,20 @@
 						{
 							"fontFamily": "\"EB Garamond\"",
 							"fontStyle": "italic",
-							"fontWeight": "500",
-							"src": [
-								"file:./assets/fonts/eb-garamond/eb-garamond-500-italic.woff2"
-							]
-						},
-						{
-							"fontFamily": "\"EB Garamond\"",
-							"fontStyle": "italic",
-							"fontWeight": "600",
-							"src": [
-								"file:./assets/fonts/eb-garamond/eb-garamond-600-italic.woff2"
-							]
-						},
-						{
-							"fontFamily": "\"EB Garamond\"",
-							"fontStyle": "italic",
 							"fontWeight": "700",
 							"src": [
 								"file:./assets/fonts/eb-garamond/eb-garamond-700-italic.woff2"
-							]
-						},
-						{
-							"fontFamily": "\"EB Garamond\"",
-							"fontStyle": "italic",
-							"fontWeight": "800",
-							"src": [
-								"file:./assets/fonts/eb-garamond/eb-garamond-800-italic.woff2"
 							]
 						}
 					],
 					"fontFamily": "\"EB Garamond\", serif",
 					"name": "EB Garamond",
 					"slug": "eb-garamond"
+				},
+				{
+					"fontFamily": "\"Playfair Display\", serif",
+					"name": "Playfair Display",
+					"slug": "playfair-display"
 				}
 			],
 			"fontSizes": [
@@ -516,7 +473,7 @@
 			"background": "var(--wp--preset--color--theme-1)",
 			"text": "var(--wp--preset--color--theme-4)"
 		},
-		"css": ".no-underline a { text-decoration: none; } button:focus-visible, .wp-block-button__link:focus-visible { outline: 2px solid var(--wp--preset--color--theme-4); outline-offset: 2px; } button[disabled], .wp-block-button__link[disabled], .wp-block-button__link:disabled { opacity: 0.5; cursor: not-allowed; } button[disabled]:hover, .wp-block-button__link[disabled]:hover, .wp-block-button__link:disabled:hover { background-color: var(--wp--preset--color--theme-4); } .wc-block-add-to-cart-with-options-variation-selector-attribute-options__pill { border-color: color-mix(in srgb, currentColor 30%, transparent); border-radius: 0; } .wp-block-woocommerce-product-review-form .comment-reply-title { font-weight: unset; }",
+		"css": ".no-underline a { text-decoration: none; } button:focus-visible, .wp-block-button__link:focus-visible { outline: 2px solid var(--wp--preset--color--theme-4); outline-offset: 2px; } button[disabled], .wp-block-button__link[disabled], .wp-block-button__link:disabled { opacity: 0.5; cursor: not-allowed; } button[disabled]:hover, .wp-block-button__link[disabled]:hover, .wp-block-button__link:disabled:hover { background-color: var(--wp--preset--color--theme-4); } .wc-block-add-to-cart-with-options-variation-selector-attribute-options__pill { border-color: color-mix(in srgb, currentColor 30%, transparent); border-radius: 0; } .wp-block-woocommerce-product-review-form .comment-reply-title { font-weight: unset; } :root { --lum-primary: #121212; --lum-secondary: #fcfaf7; --lum-accent: #9d866d; --lum-accent-soft: #b5a48e; --lum-text-main: #2c2c2c; --lum-text-light: #666666; --lum-border: #e8e8e8; --lum-transition: all 0.4s cubic-bezier(0.25,0.46,0.45,0.94); }",
 		"elements": {
 			"button": {
 				":hover": {
@@ -599,7 +556,7 @@
 			"heading": {
 				"css": "&.has-background { padding: 0; }",
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--eb-garamond)",
+					"fontFamily": "var(--wp--preset--font-family--playfair-display)",
 					"fontStyle": "normal",
 					"fontWeight": "500"
 				}

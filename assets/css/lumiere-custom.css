@@ -1,0 +1,661 @@
+/* =====================================================
+   LUMIÈRE — Custom Styles for Fashion Nook Block Theme
+   Applied over the WordPress Full Site Editor (FSE) theme
+   ===================================================== */
+
+/* --- Design Tokens --- */
+:root {
+    --lum-primary:      #121212;
+    --lum-secondary:    #fcfaf7;
+    --lum-accent:       #9d866d;
+    --lum-accent-soft:  #b5a48e;
+    --lum-text-main:    #2c2c2c;
+    --lum-text-light:   #666666;
+    --lum-white:        #ffffff;
+    --lum-border:       #e8e8e8;
+    --lum-transition:   all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --lum-header-height: 80px;
+}
+
+/* --- Base Typography --- */
+body {
+    font-family: 'Inter', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: var(--lum-text-main);
+    background-color: var(--lum-white);
+    overflow-x: hidden;
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6,
+.wp-block-site-title,
+.wp-block-site-title a {
+    font-family: 'Playfair Display', 'EB Garamond', Georgia, serif;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    color: var(--lum-primary);
+}
+
+a {
+    color: var(--lum-text-main);
+    text-decoration: none;
+    transition: var(--lum-transition);
+}
+
+/* --- Custom Scrollbar --- */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #ccc; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--lum-accent); }
+
+/* =====================================================
+   ANNOUNCEMENT BAR
+   ===================================================== */
+.lumiere-announcement-bar {
+    background: var(--lum-secondary);
+    color: var(--lum-accent);
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-bottom: 1px solid var(--lum-border);
+    position: relative;
+    z-index: 1001;
+}
+
+/* =====================================================
+   SITE HEADER — Sticky Glassmorphism
+   ===================================================== */
+.wp-block-template-part[data-slug="header"] > *:not(.lumiere-announcement-bar),
+.wc-blocks-pattern-header-centered-menu,
+.wc-blocks-header-pattern {
+    position: sticky !important;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.92) !important;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--lum-border) !important;
+    transition: var(--lum-transition);
+}
+
+/* Site Title (Logo text) */
+.wp-block-site-title {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 1.8rem !important;
+    letter-spacing: 6px !important;
+    text-transform: uppercase !important;
+    font-weight: 500 !important;
+    line-height: 1 !important;
+}
+
+.wp-block-site-title a {
+    color: var(--lum-primary) !important;
+    text-decoration: none !important;
+    font-family: 'Playfair Display', Georgia, serif !important;
+    letter-spacing: 6px !important;
+}
+
+.wp-block-site-title a:hover {
+    color: var(--lum-accent) !important;
+}
+
+/* Navigation links */
+.wp-block-navigation .wp-block-navigation-item__content,
+.wp-block-navigation a {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 0.72rem !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    color: var(--lum-text-main) !important;
+    text-decoration: none !important;
+    padding: 8px 12px !important;
+    transition: var(--lum-transition) !important;
+}
+
+.wp-block-navigation .wp-block-navigation-item__content:hover,
+.wp-block-navigation a:hover {
+    color: var(--lum-accent) !important;
+}
+
+/* Sub-menus */
+.wp-block-navigation__submenu-container {
+    background: #fff !important;
+    border: 1px solid var(--lum-border) !important;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.10) !important;
+    border-radius: 0 !important;
+}
+
+/* =====================================================
+   HERO SECTION
+   ===================================================== */
+.wp-block-cover,
+.wp-block-cover-image {
+    min-height: 88vh !important;
+}
+
+.wp-block-cover__inner-container h1,
+.wp-block-cover__inner-container h2 {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-style: italic;
+    font-size: clamp(3rem, 8vw, 5rem) !important;
+    line-height: 1 !important;
+    color: #fff !important;
+    letter-spacing: -0.02em;
+}
+
+.wp-block-cover__inner-container p {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 300 !important;
+    font-size: 1.1rem !important;
+    max-width: 450px;
+}
+
+/* Slow-zoom animation on cover blocks */
+.wp-block-cover:not(.has-parallax) .wp-block-cover__image-background,
+.wp-block-cover:not(.has-parallax) .wp-block-cover__video-background {
+    animation: lumSlowZoom 20s infinite alternate;
+    transform-origin: center center;
+}
+
+@keyframes lumSlowZoom {
+    from { transform: scale(1); }
+    to   { transform: scale(1.08); }
+}
+
+/* Gradient overlay on hero */
+.wp-block-cover::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.4), transparent);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.wp-block-cover__inner-container {
+    position: relative;
+    z-index: 2;
+}
+
+/* =====================================================
+   BUTTONS
+   ===================================================== */
+.wp-block-button__link,
+.wc-block-components-button,
+.wp-element-button {
+    background: var(--lum-primary) !important;
+    color: var(--lum-white) !important;
+    border-radius: 0 !important;
+    padding: 14px 32px !important;
+    font-family: 'Inter', sans-serif !important;
+    font-size: 0.75rem !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    font-weight: 500 !important;
+    border: none !important;
+    transition: var(--lum-transition) !important;
+}
+
+.wp-block-button__link:hover,
+.wc-block-components-button:hover,
+.wp-element-button:hover {
+    background: var(--lum-accent) !important;
+    color: var(--lum-white) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Outline button variant */
+.wp-block-button.is-style-outline .wp-block-button__link {
+    background: transparent !important;
+    border: 1px solid var(--lum-primary) !important;
+    color: var(--lum-primary) !important;
+}
+
+.wp-block-button.is-style-outline .wp-block-button__link:hover {
+    background: var(--lum-primary) !important;
+    color: var(--lum-white) !important;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* =====================================================
+   WOOCOMMERCE PRODUCT CARDS
+   ===================================================== */
+
+/* Product grid */
+.wc-block-grid__products,
+ul.wc-block-grid__products,
+.wp-block-woocommerce-product-collection .wp-block-woocommerce-product-collection-product-template {
+    gap: 40px 25px !important;
+}
+
+/* Product image — 4:5 ratio + hover zoom */
+.wc-block-grid__product-image,
+.wp-block-woocommerce-product-image,
+.woocommerce-loop-product__link img,
+.wc-block-grid__product a img,
+.woocommerce ul.products li.product img,
+figure.wc-block-components-product-image img {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 1.2s cubic-bezier(0.19, 1, 0.22, 1) !important;
+    background: #f9f9f9;
+}
+
+.wc-block-grid__product:hover img,
+.wp-block-woocommerce-product-collection .wc-block-product:hover img,
+.woocommerce ul.products li.product:hover img {
+    transform: scale(1.07) !important;
+}
+
+.wc-block-grid__product a,
+.woocommerce ul.products li.product a,
+.wp-block-woocommerce-product-collection .wc-block-product > a {
+    overflow: hidden;
+    display: block;
+}
+
+/* Product title */
+.wc-block-grid__product-title,
+.wp-block-woocommerce-product-title a,
+.woocommerce-loop-product__title {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 0.9rem !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.5px !important;
+    color: var(--lum-text-main) !important;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+/* Product price */
+.wc-block-grid__product-price,
+.price,
+.woocommerce-Price-amount {
+    color: var(--lum-accent) !important;
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+    text-align: center;
+}
+
+/* Sale badge */
+.wc-block-grid__product-onsale,
+.woocommerce span.onsale,
+.wc-block-components-product-sale-badge {
+    background: var(--lum-white) !important;
+    color: var(--lum-text-main) !important;
+    border-radius: 0 !important;
+    font-size: 0.65rem !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    padding: 6px 14px !important;
+    box-shadow: none !important;
+    min-height: unset !important;
+    min-width: unset !important;
+}
+
+/* Add to cart button */
+.wc-block-grid__product .wc-block-grid__product-add-to-cart a,
+.woocommerce ul.products li.product .button,
+.wc-block-components-product-button__button {
+    width: 100% !important;
+    text-align: center !important;
+    justify-content: center !important;
+    font-size: 0.7rem !important;
+    padding: 10px 22px !important;
+    letter-spacing: 2px !important;
+    margin-top: 12px !important;
+    background: var(--lum-primary) !important;
+    color: var(--lum-white) !important;
+    border-radius: 0 !important;
+    transition: var(--lum-transition) !important;
+}
+
+.wc-block-grid__product .wc-block-grid__product-add-to-cart a:hover,
+.woocommerce ul.products li.product .button:hover,
+.wc-block-components-product-button__button:hover {
+    background: var(--lum-accent) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* =====================================================
+   LUMIÈRE FEATURES BAR
+   ===================================================== */
+.lumiere-features {
+    background: var(--lum-secondary);
+    padding: 80px 20px;
+}
+
+.lumiere-features .lumiere-features-inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 50px;
+    text-align: center;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+    .lumiere-features .lumiere-features-inner {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.lumiere-feature-item svg {
+    width: 40px;
+    height: 40px;
+    margin: 0 auto 20px;
+    display: block;
+    color: var(--lum-accent);
+}
+
+.lumiere-feature-item h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: var(--lum-primary);
+    font-weight: 500;
+}
+
+.lumiere-feature-item p {
+    font-size: 0.9rem;
+    color: var(--lum-text-light);
+    max-width: 280px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+/* =====================================================
+   SECTION TITLES
+   ===================================================== */
+.lumiere-section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.lumiere-section-title h2 {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 2.5rem !important;
+    margin-bottom: 15px !important;
+    color: var(--lum-primary) !important;
+}
+
+.lumiere-section-title p {
+    color: var(--lum-text-light);
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+/* Section heading overrides for block theme */
+.wp-block-heading {
+    font-family: 'Playfair Display', 'EB Garamond', Georgia, serif;
+    letter-spacing: -0.02em;
+    color: var(--lum-primary);
+}
+
+/* =====================================================
+   NEWSLETTER / FORMS
+   ===================================================== */
+.wp-block-jetpack-subscriptions,
+.lumiere-newsletter-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+input[type="email"],
+input[type="text"],
+input[type="search"],
+input[type="tel"],
+textarea {
+    font-family: 'Inter', sans-serif;
+    border-radius: 0;
+    border: none;
+    border-bottom: 1px solid var(--lum-border);
+    background: transparent;
+    color: var(--lum-text-main);
+    transition: border-color 0.3s ease;
+    box-shadow: none;
+}
+
+input[type="email"]:focus,
+input[type="text"]:focus,
+input[type="search"]:focus,
+textarea:focus {
+    border-bottom-color: var(--lum-accent);
+    background: transparent;
+    outline: none;
+    box-shadow: none;
+}
+
+/* =====================================================
+   SITE FOOTER  — Dark Lumière Style
+   ===================================================== */
+.wp-block-template-part[data-slug="footer"],
+.wc-blocks-pattern-footer-large,
+.wc-blocks-footer-pattern {
+    background: var(--lum-primary) !important;
+    color: rgba(255,255,255,0.75) !important;
+}
+
+.wc-blocks-pattern-footer-large h5,
+.wc-blocks-pattern-footer-large h4,
+.wc-blocks-pattern-footer-large h3,
+.wc-blocks-pattern-footer-large h2 {
+    color: var(--lum-accent-soft) !important;
+    font-family: 'Inter', sans-serif !important;
+    font-size: 0.72rem !important;
+    letter-spacing: 3px !important;
+    text-transform: uppercase !important;
+    font-weight: 600 !important;
+    margin-bottom: 25px !important;
+}
+
+.wc-blocks-pattern-footer-large p,
+.wc-blocks-pattern-footer-large .wp-block-paragraph {
+    color: #888 !important;
+    font-size: 0.85rem !important;
+}
+
+.wc-blocks-pattern-footer-large a {
+    color: #aaa !important;
+    text-decoration: none !important;
+    font-size: 0.85rem !important;
+    font-weight: 300 !important;
+    transition: var(--lum-transition) !important;
+}
+
+.wc-blocks-pattern-footer-large a:hover {
+    color: var(--lum-white) !important;
+    padding-left: 4px !important;
+}
+
+.wc-blocks-pattern-footer-large ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.wc-blocks-pattern-footer-large ul li {
+    margin-bottom: 12px;
+    list-style: none !important;
+}
+
+/* Site title in footer */
+.wc-blocks-pattern-footer-large .wp-block-site-title,
+.wc-blocks-pattern-footer-large .wp-block-site-title a {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.8rem !important;
+    color: var(--lum-white) !important;
+    letter-spacing: 6px !important;
+    text-transform: uppercase !important;
+    text-decoration: none !important;
+}
+
+/* Social icons in footer */
+.wc-blocks-pattern-footer-large .wp-block-social-links .wp-social-link {
+    background: transparent !important;
+    color: #aaaaaa !important;
+    transition: var(--lum-transition);
+}
+
+.wc-blocks-pattern-footer-large .wp-block-social-links .wp-social-link:hover {
+    color: var(--lum-white) !important;
+}
+
+/* Footer bottom bar */
+.wc-blocks-pattern-footer-large > .wp-block-group:last-child {
+    border-top: 1px solid #2a2a2a;
+    padding-top: 30px;
+    margin-top: 20px;
+}
+
+/* =====================================================
+   WOOCOMMERCE SINGLE PRODUCT
+   ===================================================== */
+.single-product .product_title,
+.wp-block-woocommerce-product-details__product-title {
+    font-family: 'Playfair Display', serif !important;
+    font-style: italic;
+    font-weight: 500 !important;
+    color: var(--lum-primary) !important;
+    letter-spacing: -0.02em;
+}
+
+.woocommerce div.product p.price,
+.woocommerce div.product span.price {
+    color: var(--lum-accent) !important;
+    font-size: 1.3rem !important;
+    font-weight: 600 !important;
+}
+
+/* Single product add to cart */
+.single_add_to_cart_button,
+.wc-block-add-to-cart-form button {
+    background: var(--lum-primary) !important;
+    color: var(--lum-white) !important;
+    border-radius: 0 !important;
+    letter-spacing: 2px !important;
+    font-size: 0.78rem !important;
+    text-transform: uppercase !important;
+    font-weight: 500 !important;
+    padding: 16px 36px !important;
+    transition: var(--lum-transition) !important;
+}
+
+.single_add_to_cart_button:hover,
+.wc-block-add-to-cart-form button:hover {
+    background: var(--lum-accent) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* =====================================================
+   WOOCOMMERCE CART & CHECKOUT
+   ===================================================== */
+.woocommerce-cart h1,
+.woocommerce-checkout h1,
+.wp-block-woocommerce-checkout h2,
+.wp-block-woocommerce-cart h2 {
+    font-family: 'Playfair Display', serif !important;
+    font-style: italic;
+}
+
+/* =====================================================
+   SHOP / PRODUCT ARCHIVE
+   ===================================================== */
+.woocommerce-products-header__title,
+.wp-block-post-title {
+    font-family: 'Playfair Display', serif !important;
+    font-style: italic;
+    letter-spacing: -0.02em;
+    color: var(--lum-primary);
+}
+
+/* Sort/filter bar */
+.woocommerce-ordering select {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    border: 1px solid var(--lum-border);
+    padding: 8px 12px;
+    background: transparent;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.woocommerce-result-count {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
+    color: var(--lum-text-light);
+}
+
+/* =====================================================
+   BREADCRUMBS
+   ===================================================== */
+.woocommerce-breadcrumb,
+.wp-block-breadcrumbs {
+    font-size: 0.78rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--lum-text-light);
+    padding: 12px 0;
+}
+
+.woocommerce-breadcrumb a {
+    color: var(--lum-accent);
+}
+
+/* =====================================================
+   PAGINATION
+   ===================================================== */
+.wp-block-query-pagination a,
+.woocommerce-pagination .page-numbers {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 1px;
+    border-radius: 0 !important;
+}
+
+.woocommerce-pagination .page-numbers.current {
+    background: var(--lum-primary) !important;
+    color: var(--lum-white) !important;
+}
+
+/* =====================================================
+   RESPONSIVE — Mobile Adjustments
+   ===================================================== */
+@media (max-width: 767px) {
+    .lumiere-announcement-bar {
+        font-size: 0.65rem;
+        letter-spacing: 1px;
+        padding: 8px 16px;
+    }
+
+    .wp-block-cover,
+    .wp-block-cover-image {
+        min-height: 70vh !important;
+    }
+
+    .wp-block-site-title {
+        font-size: 1.4rem !important;
+        letter-spacing: 4px !important;
+    }
+
+    .lumiere-features .lumiere-features-inner {
+        gap: 30px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .wc-block-grid__products {
+        grid-template-columns: repeat(4, 1fr) !important;
+    }
+}

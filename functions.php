@@ -103,6 +103,36 @@ endif;
 
 add_action( 'wp_enqueue_scripts', 'fashion_nook_styles' );
 
+if ( ! function_exists( 'lumiere_enqueue_extra_styles' ) ) :
+	/**
+	 * Enqueue Lumière custom styles — Google Fonts + lumiere-custom.css
+	 *
+	 * @since Lumière 1.0
+	 * @return void
+	 */
+	function lumiere_enqueue_extra_styles() {
+
+		// 1. Google Fonts — Playfair Display (Inter is already bundled as a local font)
+		wp_enqueue_style(
+			'lumiere-google-fonts',
+			'https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap',
+			array(),
+			null
+		);
+
+		// 2. Lumière custom CSS (loads after the main theme stylesheet)
+		wp_enqueue_style(
+			'lumiere-custom',
+			get_stylesheet_directory_uri() . '/assets/css/lumiere-custom.css',
+			array( 'fashion-nook-style', 'lumiere-google-fonts' ),
+			filemtime( get_stylesheet_directory() . '/assets/css/lumiere-custom.css' )
+		);
+	}
+endif;
+
+add_action( 'wp_enqueue_scripts', 'lumiere_enqueue_extra_styles', 20 );
+
+
 if ( ! function_exists( 'fashion_nook_remove_upsells' ) ) :
 	/**
 	 * Remove upsells from product description.
