@@ -659,3 +659,104 @@ textarea:focus {
         grid-template-columns: repeat(4, 1fr) !important;
     }
 }
+
+/* =====================================================
+   HOMEPAGE  Lumière Product Cards (Static Grid)
+   Used in templates/home.html .lumiere-product-card
+   ===================================================== */
+
+/* 4-column responsive product grid on homepage */
+.home .wp-block-columns.is-layout-flex {
+    gap: 40px 25px !important;
+}
+
+@media (max-width: 767px) {
+    .home .wp-block-columns.is-layout-flex {
+        flex-direction: column !important;
+        gap: 40px !important;
+    }
+}
+
+/* Product card wrapper */
+.lumiere-product-card {
+    gap: 0 !important;
+    cursor: pointer;
+}
+
+.lumiere-product-card .wp-block-image {
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.lumiere-product-card .wp-block-image img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+    transition: transform 1.2s cubic-bezier(0.19, 1, 0.22, 1);
+    background: #f9f9f9;
+}
+
+.lumiere-product-card:hover .wp-block-image img {
+    transform: scale(1.08);
+}
+
+/* Hero  override any min-height set by block on mobile */
+@media (max-width: 767px) {
+    .home .wp-block-cover.alignfull {
+        min-height: 75vh !important;
+    }
+
+    .home .wp-block-cover__inner-container .wp-block-group {
+        padding-left: 24px !important;
+        padding-right: 24px !important;
+    }
+}
+
+/* Newsletter inline form on homepage */
+.lumiere-nl-form {
+    align-items: center;
+}
+
+@media (max-width: 600px) {
+    .lumiere-nl-form {
+        flex-direction: column !important;
+        border-bottom: none !important;
+        gap: 0;
+    }
+    .lumiere-nl-form input {
+        border-bottom: 1px solid #121212 !important;
+        width: 100%;
+    }
+    .lumiere-nl-form button {
+        width: 100%;
+        text-align: center;
+        margin-top: 12px;
+    }
+}
+
+/* Engagement / Comment Prompt on homepage */
+.comment-prompt {
+    max-width: 700px;
+    margin: 0 auto;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.comment-prompt input {
+    background: #ffffff !important;
+    border: 1px solid var(--lum-border) !important;
+    padding: 12px 15px !important;
+}
+
+.comment-prompt button {
+    background: var(--lum-primary) !important;
+    color: #ffffff !important;
+    transition: var(--lum-transition) !important;
+}
+
+.comment-prompt button:hover {
+    background: var(--lum-accent) !important;
+    transform: translateY(-2px);
+}
+

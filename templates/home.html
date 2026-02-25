@@ -3,19 +3,302 @@
 <!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
 <main class="wp-block-group">
 
-    <!-- wp:pattern {"slug":"fashion-nook/featured-category-hero-cover"} /-->
+    <!-- HERO SECTION -->
+    <!-- wp:cover {"url":"https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format\u0026fit=crop\u0026q=80\u0026w=2000","dimRatio":40,"overlayColor":"theme-5","isUserOverlayColor":true,"minHeight":90,"minHeightUnit":"vh","contentPosition":"center left","align":"full","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}}} -->
+    <div class="wp-block-cover alignfull has-custom-content-position is-position-center-left"
+        style="margin-top:0;margin-bottom:0;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0;min-height:90vh">
+        <span aria-hidden="true"
+            class="wp-block-cover__background has-theme-5-background-color has-background-dim-40 has-background-dim"></span>
+        <img class="wp-block-cover__image-background" alt=""
+            src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format\u0026fit=crop\u0026q=80\u0026w=2000"
+            data-object-fit="cover" />
+        <div class="wp-block-cover__inner-container">
+            <!-- wp:group {"style":{"spacing":{"padding":{"left":"var:preset|spacing|60","right":"var:preset|spacing|60"}}},"layout":{"type":"constrained","justifyContent":"left","contentSize":"620px"}} -->
+            <div class="wp-block-group"
+                style="padding-left:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60)">
+                <!-- wp:paragraph {"style":{"typography":{"textTransform":"uppercase","letterSpacing":"4px","fontWeight":"300","fontSize":"0.8rem"}},"textColor":"theme-1"} -->
+                <p class="has-theme-1-color has-text-color"
+                    style="font-size:0.8rem;font-weight:300;letter-spacing:4px;text-transform:uppercase">Autumn/Winter
+                    Atelier</p>
+                <!-- /wp:paragraph -->
 
-    <!-- wp:pattern {"slug":"fashion-nook/product-collection-static"} /-->
+                <!-- wp:heading {"level":1,"textColor":"theme-1","style":{"typography":{"fontStyle":"italic","lineHeight":"1","fontSize":"clamp(3rem, 8vw, 5rem)"},"spacing":{"margin":{"top":"20px","bottom":"25px"}}}} -->
+                <h1 class="wp-block-heading has-theme-1-color has-text-color"
+                    style="margin-top:20px;margin-bottom:25px;font-size:clamp(3rem, 8vw, 5rem);font-style:italic;line-height:1">
+                    The Art of<br>the Commute</h1>
+                <!-- /wp:heading -->
 
-    <!-- wp:pattern {"slug":"fashion-nook/featured-categories-double"} /-->
+                <!-- wp:paragraph {"textColor":"theme-1","style":{"typography":{"fontWeight":"300","fontSize":"1.1rem"},"spacing":{"margin":{"bottom":"40px"}}}} -->
+                <p class="has-theme-1-color has-text-color" style="margin-bottom:40px;font-size:1.1rem;font-weight:300">
+                    Elegant silhouettes for the modern woman. Flattering fits and versatile styles that transition
+                    seamlessly from the boardroom to light social evenings.</p>
+                <!-- /wp:paragraph -->
 
-    <!-- wp:pattern {"slug":"fashion-nook/hero-headline"} /-->
+                <!-- wp:buttons -->
+                <div class="wp-block-buttons">
+                    <!-- wp:button {"style":{"border":{"radius":"0px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"36px","right":"36px"}},"typography":{"letterSpacing":"2px","fontSize":"0.75rem","textTransform":"uppercase","fontWeight":"500"}}} -->
+                    <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#collection"
+                            style="border-radius:0px;padding-top:16px;padding-right:36px;padding-bottom:16px;padding-left:36px;font-size:0.75rem;font-weight:500;letter-spacing:2px;text-transform:uppercase">Discover
+                            the Collection</a></div>
+                    <!-- /wp:button -->
+                </div>
+                <!-- /wp:buttons -->
+            </div>
+            <!-- /wp:group -->
+        </div>
+    </div>
+    <!-- /wp:cover -->
 
-    <!-- wp:pattern {"slug":"fashion-nook/featured-category-cover"} /-->
+    <!-- PRODUCT GRID SECTION -->
+    <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"100px","bottom":"100px","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+    <div class="wp-block-group alignfull"
+        style="padding-top:100px;padding-right:var(--wp--preset--spacing--60);padding-bottom:100px;padding-left:var(--wp--preset--spacing--60)"
+        id="collection">
+        <!-- wp:group {"style":{"spacing":{"margin":{"bottom":"60px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+        <div class="wp-block-group" style="margin-bottom:60px">
+            <!-- wp:heading {"textAlign":"center","level":2,"style":{"typography":{"fontSize":"2.5rem"}}} -->
+            <h2 class="wp-block-heading has-text-align-center" style="font-size:2.5rem">The Office Edit</h2>
+            <!-- /wp:heading -->
+            <!-- wp:paragraph {"textAlign":"center","style":{"typography":{"fontWeight":"300","letterSpacing":"1px"}},"textColor":"theme-4"} -->
+            <p class="has-theme-4-color has-text-color has-text-align-center"
+                style="font-weight:300;letter-spacing:1px">Sophistication in every stitch</p>
+            <!-- /wp:paragraph -->
+        </div>
+        <!-- /wp:group -->
 
-    <!-- wp:pattern {"slug":"fashion-nook/customer-reviews-static"} /-->
+        <!-- wp:columns {"isStackedOnMobile":true,"style":{"spacing":{"blockGap":{"top":"40px","left":"25px"}}}} -->
+        <div class="wp-block-columns is-not-stacked-on-mobile" style="gap:40px 25px">
+            <!-- wp:column -->
+            <div class="wp-block-column">
+                <!-- wp:group {"className":"lumiere-product-card"} -->
+                <div class="wp-block-group lumiere-product-card">
+                    <!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"product-image-wrapper"} -->
+                    <figure class="wp-block-image size-large product-image-wrapper"><img
+                            src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format\u0026fit=crop\u0026q=80\u0026w=800"
+                            alt="" /></figure>
+                    <!-- /wp:image -->
+                    <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"500","letterSpacing":"0.5px"}}} -->
+                    <h3 class="wp-block-heading has-text-align-center"
+                        style="font-size:0.9rem;font-weight:500;letter-spacing:0.5px">The Signature Wrap Dress</h3>
+                    <!-- /wp:heading -->
+                    <!-- wp:paragraph {"textAlign":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"theme-3"} -->
+                    <p class="has-theme-3-color has-text-color has-text-align-center"
+                        style="font-size:0.85rem;font-weight:600">$245.00</p>
+                    <!-- /wp:paragraph -->
+                </div>
+                <!-- /wp:group -->
+            </div>
+            <!-- /wp:column -->
+            <!-- wp:column -->
+            <div class="wp-block-column">
+                <!-- wp:group {"className":"lumiere-product-card"} -->
+                <div class="wp-block-group lumiere-product-card">
+                    <!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"product-image-wrapper"} -->
+                    <figure class="wp-block-image size-large product-image-wrapper"><img
+                            src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format\u0026fit=crop\u0026q=80\u0026w=800"
+                            alt="" /></figure>
+                    <!-- /wp:image -->
+                    <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"500","letterSpacing":"0.5px"}}} -->
+                    <h3 class="wp-block-heading has-text-align-center"
+                        style="font-size:0.9rem;font-weight:500;letter-spacing:0.5px">Hourglass Sheath Dress</h3>
+                    <!-- /wp:heading -->
+                    <!-- wp:paragraph {"textAlign":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"theme-3"} -->
+                    <p class="has-theme-3-color has-text-color has-text-align-center"
+                        style="font-size:0.85rem;font-weight:600">$210.00</p>
+                    <!-- /wp:paragraph -->
+                </div>
+                <!-- /wp:group -->
+            </div>
+            <!-- /wp:column -->
+            <!-- wp:column -->
+            <div class="wp-block-column">
+                <!-- wp:group {"className":"lumiere-product-card"} -->
+                <div class="wp-block-group lumiere-product-card">
+                    <!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"product-image-wrapper"} -->
+                    <figure class="wp-block-image size-large product-image-wrapper"><img
+                            src="https://images.unsplash.com/photo-1568252542512-9fe8fe9c87bb?auto=format\u0026fit=crop\u0026q=80\u0026w=800"
+                            alt="" /></figure>
+                    <!-- /wp:image -->
+                    <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"500","letterSpacing":"0.5px"}}} -->
+                    <h3 class="wp-block-heading has-text-align-center"
+                        style="font-size:0.9rem;font-weight:500;letter-spacing:0.5px">Pleated Midi in Noir</h3>
+                    <!-- /wp:heading -->
+                    <!-- wp:paragraph {"textAlign":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"theme-3"} -->
+                    <p class="has-theme-3-color has-text-color has-text-align-center"
+                        style="font-size:0.85rem;font-weight:600">$285.00</p>
+                    <!-- /wp:paragraph -->
+                </div>
+                <!-- /wp:group -->
+            </div>
+            <!-- /wp:column -->
+            <!-- wp:column -->
+            <div class="wp-block-column">
+                <!-- wp:group {"className":"lumiere-product-card"} -->
+                <div class="wp-block-group lumiere-product-card">
+                    <!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"product-image-wrapper"} -->
+                    <figure class="wp-block-image size-large product-image-wrapper"><img
+                            src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format\u0026fit=crop\u0026q=80\u0026w=800"
+                            alt="" /></figure>
+                    <!-- /wp:image -->
+                    <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"500","letterSpacing":"0.5px"}}} -->
+                    <h3 class="wp-block-heading has-text-align-center"
+                        style="font-size:0.9rem;font-weight:500;letter-spacing:0.5px">Merino Wool Column Dress</h3>
+                    <!-- /wp:heading -->
+                    <!-- wp:paragraph {"textAlign":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"theme-3"} -->
+                    <p class="has-theme-3-color has-text-color has-text-align-center"
+                        style="font-size:0.85rem;font-weight:600">$195.00</p>
+                    <!-- /wp:paragraph -->
+                </div>
+                <!-- /wp:group -->
+            </div>
+            <!-- /wp:column -->
+        </div>
+        <!-- /wp:columns -->
 
-    <!-- wp:pattern {"slug":"fashion-nook/social-instagram-feed"} /-->
+        <!-- wp:group {"style":{"spacing":{"margin":{"top":"60px"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
+        <div class="wp-block-group" style="margin-top:60px">
+            <!-- wp:buttons -->
+            <div class="wp-block-buttons">
+                <!-- wp:button {"className":"is-style-outline","style":{"border":{"radius":"0px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"36px","right":"36px"}},"typography":{"letterSpacing":"2px","fontSize":"0.75rem","textTransform":"uppercase","fontWeight":"500"}}} -->
+                <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button"
+                        href="#"
+                        style="border-radius:0px;padding-top:16px;padding-right:36px;padding-bottom:16px;padding-left:36px;font-size:0.75rem;font-weight:500;letter-spacing:2px;text-transform:uppercase">Explore
+                        All Styles</a></div>
+                <!-- /wp:button -->
+            </div>
+            <!-- /wp:buttons -->
+        </div>
+        <!-- /wp:group -->
+    </div>
+    <!-- /wp:group -->
+
+    <!-- FEATURES SECTION -->
+    <!-- wp:group {"align":"full","className":"features","style":{"spacing":{"padding":{"top":"80px","bottom":"80px","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}},"color":{"background":"var:preset|color|theme-2"}},"layout":{"type":"constrained"}} -->
+    <div class="wp-block-group alignfull features has-theme-2-background-color has-background"
+        style="padding-top:80px;padding-right:var(--wp--preset--spacing--60);padding-bottom:80px;padding-left:var(--wp--preset--spacing--60)">
+        <!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"50px"}}}} -->
+        <div class="wp-block-columns" style="gap:50px">
+            <!-- wp:column -->
+            <div class="wp-block-column">
+                <!-- wp:group {"className":"feature-item","layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+                <div class="wp-block-group feature-item" style="text-align:center">
+                    <!-- wp:html -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" width="40" height="40"
+                        style="margin: 0 auto 20px; color: var(--lum-accent); display: block;">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                    </svg>
+                    <!-- /wp:html -->
+                    <!-- wp:heading {"level":4,"style":{"typography":{"fontSize":"1.2rem"}}} -->
+                    <h4 class="wp-block-heading" style="font-size:1.2rem;margin-bottom:15px">Premium Composition</h4>
+                    <!-- /wp:heading -->
+                    <!-- wp:paragraph {"style":{"typography":{"fontSize":"0.9rem"}},"textColor":"theme-4"} -->
+                    <p class="has-theme-4-color has-text-color" style="font-size:0.9rem;max-width:280px;margin:0 auto">
+                        We use only the finest natural fibers that provide breathability and lasting luxury.</p>
+                    <!-- /wp:paragraph -->
+                </div>
+                <!-- /wp:group -->
+            </div>
+            <!-- /wp:column -->
+            <!-- wp:column -->
+            <div class="wp-block-column">
+                <!-- wp:group {"className":"feature-item","layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+                <div class="wp-block-group feature-item" style="text-align:center">
+                    <!-- wp:html -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" width="40" height="40"
+                        style="margin: 0 auto 20px; color: var(--lum-accent); display: block;">
+                        <path d="M20 7h-9m3 3H5m11 3h-4M8 16h7"></path>
+                    </svg>
+                    <!-- /wp:html -->
+                    <!-- wp:heading {"level":4,"style":{"typography":{"fontSize":"1.2rem"}}} -->
+                    <h4 class="wp-block-heading" style="font-size:1.2rem;margin-bottom:15px">Commute-Ready</h4>
+                    <!-- /wp:heading -->
+                    <!-- wp:paragraph {"style":{"typography":{"fontSize":"0.9rem"}},"textColor":"theme-4"} -->
+                    <p class="has-theme-4-color has-text-color" style="font-size:0.9rem;max-width:280px;margin:0 auto">
+                        Innovative wrinkle-resistant weaves keep you looking pristine from 9 AM to 9 PM.</p>
+                    <!-- /wp:paragraph -->
+                </div>
+                <!-- /wp:group -->
+            </div>
+            <!-- /wp:column -->
+            <!-- wp:column -->
+            <div class="wp-block-column">
+                <!-- wp:group {"className":"feature-item","layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+                <div class="wp-block-group feature-item" style="text-align:center">
+                    <!-- wp:html -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" width="40" height="40"
+                        style="margin: 0 auto 20px; color: var(--lum-accent); display: block;">
+                        <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"></path>
+                        <path d="M12 8v4l3 3"></path>
+                    </svg>
+                    <!-- /wp:html -->
+                    <!-- wp:heading {"level":4,"style":{"typography":{"fontSize":"1.2rem"}}} -->
+                    <h4 class="wp-block-heading" style="font-size:1.2rem;margin-bottom:15px">Versatile Design</h4>
+                    <!-- /wp:heading -->
+                    <!-- wp:paragraph {"style":{"typography":{"fontSize":"0.9rem"}},"textColor":"theme-4"} -->
+                    <p class="has-theme-4-color has-text-color" style="font-size:0.9rem;max-width:280px;margin:0 auto">
+                        Silhouettes carefully engineered to transition elegantly from office to social settings.</p>
+                    <!-- /wp:paragraph -->
+                </div>
+                <!-- /wp:group -->
+            </div>
+            <!-- /wp:column -->
+        </div>
+        <!-- /wp:columns -->
+    </div>
+    <!-- /wp:group -->
+
+    <!-- ENGAGEMENT SECTION -->
+    <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"100px","bottom":"100px","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+    <div class="wp-block-group alignfull"
+        style="padding-top:100px;padding-right:var(--wp--preset--spacing--60);padding-bottom:100px;padding-left:var(--wp--preset--spacing--60)">
+        <!-- wp:group {"className":"comment-prompt","style":{"spacing":{"padding":{"top":"60px","bottom":"60px","left":"20px","right":"20px"}},"color":{"background":"var:preset|color|theme-2"}},"layout":{"type":"constrained","contentSize":"700px"}} -->
+        <div class="wp-block-group comment-prompt has-theme-2-background-color has-background"
+            style="padding-top:60px;padding-right:20px;padding-bottom:60px;padding-left:20px">
+            <!-- wp:heading {"textAlign":"center","level":2,"style":{"typography":{"fontSize":"2.2rem"}}} -->
+            <h2 class="wp-block-heading has-text-align-center" style="font-size:2.2rem;margin-bottom:20px">Which style
+                defines you?</h2>
+            <!-- /wp:heading -->
+            <!-- wp:paragraph {"textAlign":"center","textColor":"theme-4","style":{"spacing":{"margin":{"bottom":"30px"}}}} -->
+            <p class="has-theme-4-color has-text-color has-text-align-center" style="margin-bottom:30px">We're
+                constantly evolving our collection. Comment your favorite dress style below to help shape our next
+                season.</p>
+            <!-- /wp:paragraph -->
+            <!-- wp:html -->
+            <form style="max-width: 500px; margin: 0 auto; display: flex; gap: 10px;">
+                <input type="text" placeholder="Share your favorite style..."
+                    style="flex: 1; padding: 12px; border: 1px solid #ddd; outline: none; background: #fff;">
+                <button type="submit" class="wp-element-button"
+                    style="padding: 10px 20px; background: var(--lum-primary); color: #fff; border: none; cursor: pointer; text-transform: uppercase; font-size: 0.75rem; font-weight: 500; letter-spacing: 2px;">Post</button>
+            </form>
+            <!-- /wp:html -->
+        </div>
+        <!-- /wp:group -->
+    </div>
+    <!-- /wp:group -->
+
+    <!-- NEWSLETTER SECTION -->
+    <!-- wp:group {"align":"full","className":"newsletter","style":{"spacing":{"padding":{"top":"100px","bottom":"100px","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+    <div class="wp-block-group alignfull newsletter"
+        style="padding-top:100px;padding-right:var(--wp--preset--spacing--60);padding-bottom:100px;padding-left:var(--wp--preset--spacing--60)">
+        <!-- wp:heading {"textAlign":"center","level":2,"style":{"typography":{"fontSize":"2.2rem"}}} -->
+        <h2 class="wp-block-heading has-text-align-center" style="font-size:2.2rem;margin-bottom:15px">Lumière Society
+        </h2>
+        <!-- /wp:heading -->
+        <!-- wp:paragraph {"textAlign":"center","textColor":"theme-4"} -->
+        <p class="has-theme-4-color has-text-color has-text-align-center">Join our inner circle for early access and
+            sartorial inspiration.</p>
+        <!-- /wp:paragraph -->
+        <!-- wp:html -->
+        <form class="newsletter-form"
+            style="display: flex; max-width: 600px; margin: 40px auto 0; border-bottom: 1px solid var(--lum-primary);">
+            <input type="email" placeholder="Email Address" required
+                style="padding: 15px 0; border: none; font-family: inherit; outline: none; font-size: 1rem; flex: 1; background: transparent;">
+            <button type="submit"
+                style="background: none; border: none; padding: 15px; text-transform: uppercase; letter-spacing: 2px; font-weight: 600; cursor: pointer;">Subscribe</button>
+        </form>
+        <!-- /wp:html -->
+    </div>
+    <!-- /wp:group -->
 
 </main>
 <!-- /wp:group -->
