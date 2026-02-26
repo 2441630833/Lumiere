@@ -37,7 +37,7 @@
                 <!-- wp:buttons -->
                 <div class="wp-block-buttons">
                     <!-- wp:button {"style":{"border":{"radius":"0px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"36px","right":"36px"}},"typography":{"letterSpacing":"2px","fontSize":"0.75rem","textTransform":"uppercase","fontWeight":"500"}}} -->
-                    <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#collection"
+                    <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/?post_type=product"
                             style="border-radius:0px;padding-top:16px;padding-right:36px;padding-bottom:16px;padding-left:36px;font-size:0.75rem;font-weight:500;letter-spacing:2px;text-transform:uppercase">Discover
                             the Collection</a></div>
                     <!-- /wp:button -->
@@ -66,94 +66,19 @@
         </div>
         <!-- /wp:group -->
 
-        <!-- wp:columns {"isStackedOnMobile":true,"style":{"spacing":{"blockGap":{"top":"40px","left":"25px"}}}} -->
-        <div class="wp-block-columns is-not-stacked-on-mobile" style="gap:40px 25px">
-            <!-- wp:column -->
-            <div class="wp-block-column">
-                <!-- wp:group {"className":"lumiere-product-card"} -->
+        <!-- wp:query {"query":{"perPage":4,"pages":0,"offset":0,"postType":["product"],"order":"desc","orderBy":"date"},"displayLayout":{"type":"flex","columns":4},"align":"full"} -->
+        <div class="wp-block-query alignfull">
+            <!-- wp:post-template {"layout":{"type":"grid","columnCount":4}} -->
+                <!-- wp:group {"className":"lumiere-product-card","layout":{"type":"flex","orientation":"vertical"}} -->
                 <div class="wp-block-group lumiere-product-card">
-                    <!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"product-image-wrapper"} -->
-                    <figure class="wp-block-image size-large product-image-wrapper"><img
-                            src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format\u0026fit=crop\u0026q=80\u0026w=800"
-                            alt="" /></figure>
-                    <!-- /wp:image -->
-                    <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"500","letterSpacing":"0.5px"}}} -->
-                    <h3 class="wp-block-heading has-text-align-center"
-                        style="font-size:0.9rem;font-weight:500;letter-spacing:0.5px">The Signature Wrap Dress</h3>
-                    <!-- /wp:heading -->
-                    <!-- wp:paragraph {"textAlign":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"theme-3"} -->
-                    <p class="has-theme-3-color has-text-color has-text-align-center"
-                        style="font-size:0.85rem;font-weight:600">$245.00</p>
-                    <!-- /wp:paragraph -->
+                    <!-- wp:post-featured-image {"sizeSlug":"large","style":{"dimensions":{"aspectRatio":"4/5"}}} /-->
+                    <!-- wp:post-title {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"500","letterSpacing":"0.5px"}}} /-->
+                    <!-- wp:woocommerce/product-price {"textAlign":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"},"color":{"text":"#9d866d"}}} /-->
                 </div>
                 <!-- /wp:group -->
-            </div>
-            <!-- /wp:column -->
-            <!-- wp:column -->
-            <div class="wp-block-column">
-                <!-- wp:group {"className":"lumiere-product-card"} -->
-                <div class="wp-block-group lumiere-product-card">
-                    <!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"product-image-wrapper"} -->
-                    <figure class="wp-block-image size-large product-image-wrapper"><img
-                            src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format\u0026fit=crop\u0026q=80\u0026w=800"
-                            alt="" /></figure>
-                    <!-- /wp:image -->
-                    <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"500","letterSpacing":"0.5px"}}} -->
-                    <h3 class="wp-block-heading has-text-align-center"
-                        style="font-size:0.9rem;font-weight:500;letter-spacing:0.5px">Hourglass Sheath Dress</h3>
-                    <!-- /wp:heading -->
-                    <!-- wp:paragraph {"textAlign":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"theme-3"} -->
-                    <p class="has-theme-3-color has-text-color has-text-align-center"
-                        style="font-size:0.85rem;font-weight:600">$210.00</p>
-                    <!-- /wp:paragraph -->
-                </div>
-                <!-- /wp:group -->
-            </div>
-            <!-- /wp:column -->
-            <!-- wp:column -->
-            <div class="wp-block-column">
-                <!-- wp:group {"className":"lumiere-product-card"} -->
-                <div class="wp-block-group lumiere-product-card">
-                    <!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"product-image-wrapper"} -->
-                    <figure class="wp-block-image size-large product-image-wrapper"><img
-                            src="https://images.unsplash.com/photo-1568252542512-9fe8fe9c87bb?auto=format\u0026fit=crop\u0026q=80\u0026w=800"
-                            alt="" /></figure>
-                    <!-- /wp:image -->
-                    <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"500","letterSpacing":"0.5px"}}} -->
-                    <h3 class="wp-block-heading has-text-align-center"
-                        style="font-size:0.9rem;font-weight:500;letter-spacing:0.5px">Pleated Midi in Noir</h3>
-                    <!-- /wp:heading -->
-                    <!-- wp:paragraph {"textAlign":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"theme-3"} -->
-                    <p class="has-theme-3-color has-text-color has-text-align-center"
-                        style="font-size:0.85rem;font-weight:600">$285.00</p>
-                    <!-- /wp:paragraph -->
-                </div>
-                <!-- /wp:group -->
-            </div>
-            <!-- /wp:column -->
-            <!-- wp:column -->
-            <div class="wp-block-column">
-                <!-- wp:group {"className":"lumiere-product-card"} -->
-                <div class="wp-block-group lumiere-product-card">
-                    <!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"product-image-wrapper"} -->
-                    <figure class="wp-block-image size-large product-image-wrapper"><img
-                            src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format\u0026fit=crop\u0026q=80\u0026w=800"
-                            alt="" /></figure>
-                    <!-- /wp:image -->
-                    <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"500","letterSpacing":"0.5px"}}} -->
-                    <h3 class="wp-block-heading has-text-align-center"
-                        style="font-size:0.9rem;font-weight:500;letter-spacing:0.5px">Merino Wool Column Dress</h3>
-                    <!-- /wp:heading -->
-                    <!-- wp:paragraph {"textAlign":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"theme-3"} -->
-                    <p class="has-theme-3-color has-text-color has-text-align-center"
-                        style="font-size:0.85rem;font-weight:600">$195.00</p>
-                    <!-- /wp:paragraph -->
-                </div>
-                <!-- /wp:group -->
-            </div>
-            <!-- /wp:column -->
+            <!-- /wp:post-template -->
         </div>
-        <!-- /wp:columns -->
+        <!-- /wp:query -->
 
         <!-- wp:group {"style":{"spacing":{"margin":{"top":"60px"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
         <div class="wp-block-group" style="margin-top:60px">
@@ -161,7 +86,7 @@
             <div class="wp-block-buttons">
                 <!-- wp:button {"className":"is-style-outline","style":{"border":{"radius":"0px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"36px","right":"36px"}},"typography":{"letterSpacing":"2px","fontSize":"0.75rem","textTransform":"uppercase","fontWeight":"500"}}} -->
                 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button"
-                        href="#"
+                        href="/?post_type=product"
                         style="border-radius:0px;padding-top:16px;padding-right:36px;padding-bottom:16px;padding-left:36px;font-size:0.75rem;font-weight:500;letter-spacing:2px;text-transform:uppercase">Explore
                         All Styles</a></div>
                 <!-- /wp:button -->
@@ -264,12 +189,57 @@
                 season.</p>
             <!-- /wp:paragraph -->
             <!-- wp:html -->
-            <form style="max-width: 500px; margin: 0 auto; display: flex; gap: 10px;">
-                <input type="text" placeholder="Share your favorite style..."
+            <form id="lumiere-feedback-form" style="max-width: 500px; margin: 0 auto; display: flex; gap: 10px;"
+                onsubmit="handleFeedbackSubmit(event);">
+                <input type="text" id="lumiere-style-input" placeholder="Share your favorite style..."
                     style="flex: 1; padding: 12px; border: 1px solid #ddd; outline: none; background: #fff;">
                 <button type="submit" class="wp-element-button"
                     style="padding: 10px 20px; background: var(--lum-primary); color: #fff; border: none; cursor: pointer; text-transform: uppercase; font-size: 0.75rem; font-weight: 500; letter-spacing: 2px;">Post</button>
             </form>
+            <div id="lumiere-feedback-message" style="text-align:center;margin-top:15px;font-size:0.9rem;color:#666;"></div>
+            <script>
+            function handleFeedbackSubmit(event) {
+                event.preventDefault();
+                const styleInput = document.getElementById('lumiere-style-input');
+                const messageDiv = document.getElementById('lumiere-feedback-message');
+                const style = styleInput.value.trim();
+                
+                console.log('Feedback submit triggered');
+                console.log('Style entered:', style);
+                
+                if (!style) {
+                    messageDiv.textContent = 'Please share your favorite style.';
+                    messageDiv.style.color = '#e74c3c';
+                    console.log('Empty style input');
+                    return;
+                }
+                
+                // Show success message
+                messageDiv.textContent = 'Thank you for your feedback! We appreciate your input.';
+                messageDiv.style.color = '#27ae60';
+                console.log('Success message displayed');
+                
+                // Clear the form
+                styleInput.value = '';
+                
+                // Here you would typically send the feedback to your server
+                console.log('Style feedback submitted:', style);
+            }
+            
+            // Ensure the function is available globally
+            window.handleFeedbackSubmit = handleFeedbackSubmit;
+            
+            // Debug: Check if elements exist when page loads
+            document.addEventListener('DOMContentLoaded', function() {
+                const feedbackForm = document.getElementById('lumiere-feedback-form');
+                const styleInput = document.getElementById('lumiere-style-input');
+                const messageDiv = document.getElementById('lumiere-feedback-message');
+                
+                console.log('Feedback form found:', !!feedbackForm);
+                console.log('Style input found:', !!styleInput);
+                console.log('Feedback message div found:', !!messageDiv);
+            });
+            </script>
             <!-- /wp:html -->
         </div>
         <!-- /wp:group -->
@@ -290,12 +260,58 @@
         <!-- /wp:paragraph -->
         <!-- wp:html -->
         <form class="newsletter-form"
-            style="display: flex; max-width: 600px; margin: 40px auto 0; border-bottom: 1px solid var(--lum-primary);">
-            <input type="email" placeholder="Email Address" required
+            style="display: flex; max-width: 600px; margin: 40px auto 0; border-bottom: 1px solid var(--lum-primary);"
+            onsubmit="handleNewsletterSubmit(event);">
+            <input type="email" id="lumiere-email-input" placeholder="Email Address" required
                 style="padding: 15px 0; border: none; font-family: inherit; outline: none; font-size: 1rem; flex: 1; background: transparent;">
             <button type="submit"
                 style="background: none; border: none; padding: 15px; text-transform: uppercase; letter-spacing: 2px; font-weight: 600; cursor: pointer;">Subscribe</button>
         </form>
+        <div id="lumiere-newsletter-message" style="text-align:center;margin-top:15px;font-size:0.9rem;color:#666;"></div>
+        <script>
+        function handleNewsletterSubmit(event) {
+            console.log('Newsletter submit triggered');
+            event.preventDefault();
+            const email = document.getElementById('lumiere-email-input').value;
+            const messageDiv = document.getElementById('lumiere-newsletter-message');
+            
+            console.log('Email entered:', email);
+            
+            // Simple email validation
+            if (!email || !email.includes('@')) {
+                messageDiv.textContent = 'Please enter a valid email address.';
+                messageDiv.style.color = '#e74c3c';
+                console.log('Invalid email');
+                return;
+            }
+            
+            // Show success message
+            messageDiv.textContent = 'Thank you for subscribing! Welcome to Lumière Society.';
+            messageDiv.style.color = '#27ae60';
+            console.log('Success message displayed');
+            
+            // Clear the form
+            document.getElementById('lumiere-email-input').value = '';
+            
+            // Here you would typically send the email to your newsletter service
+            console.log('Newsletter subscription for:', email);
+        }
+        
+        // Ensure the function is available globally
+        window.handleNewsletterSubmit = handleNewsletterSubmit;
+        
+        // Debug: Check if elements exist when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('DOM loaded');
+            const form = document.querySelector('.newsletter-form');
+            const emailInput = document.getElementById('lumiere-email-input');
+            const messageDiv = document.getElementById('lumiere-newsletter-message');
+            
+            console.log('Newsletter form found:', !!form);
+            console.log('Email input found:', !!emailInput);
+            console.log('Message div found:', !!messageDiv);
+        });
+        </script>
         <!-- /wp:html -->
     </div>
     <!-- /wp:group -->
