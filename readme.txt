@@ -35,7 +35,7 @@ Perfect for fashion boutiques, apparel shops, and style-driven brands, this them
 
 == Copyright ==
 
-Fashion Nook WordPress Theme, (C) 2025 The Theme Nook
+Fashion Nook WordPress Theme, (C) 2026 The Theme Nook
 Fashion Nook is distributed under the terms of the GNU GPL.
 
 This program is free software: you can redistribute it and/or modify
