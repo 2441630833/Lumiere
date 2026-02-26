@@ -1,3 +1,9 @@
+<?php
+/*
+Template Name: Refund & Returns Policy
+*/
+get_header(); ?>
+
 <!-- wp:template-part {"slug":"header"} /-->
 
 <!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
@@ -86,7 +92,7 @@
             <!-- wp:list {"ordered":true,"style":{"spacing":{"margin":{"bottom":"20px"}}}} -->
             <ol style="margin-bottom:20px">
                 <!-- wp:list-item -->
-                <li><strong>Contact Us:</strong> Email returns@lumiere-atelier.com with your order number and reason for return</li>
+                <li><strong>Contact Us:</strong> Email returns@lumierestyles.top with your order number and reason for return</li>
                 <!-- /wp:list-item -->
                 <!-- wp:list-item -->
                 <li><strong>Receive Authorization:</strong> We will email you a return authorization and shipping label</li>
@@ -193,7 +199,7 @@
             <p style="line-height:1.6"><strong>Returns Department:</strong> returns@lumierestyles.top<br>
 <strong>Customer Service:</strong> support@lumierestyles.top<br>
 <strong>Phone:</strong> +1 608-957-3558<br>
-<strong>Hours:</strong> Monday-Friday, 9:00 AM - 5:00 PM UTC+8 </p>
+<strong>Hours:</strong> Monday-Friday, 9:00 AM - 5:00 PM UTC+8</p>
             <!-- /wp:paragraph -->
             
             <!-- wp:heading {"level":2,"style":{"spacing":{"margin":{"top":"40px","bottom":"20px"}}}} -->
@@ -214,3 +220,5 @@
 <!-- /wp:group -->
 
 <!-- wp:template-part {"slug":"footer"} /-->
+
+<?php get_footer(); ?>

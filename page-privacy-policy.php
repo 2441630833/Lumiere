@@ -1,3 +1,9 @@
+<?php
+/*
+Template Name: Privacy Policy
+*/
+get_header(); ?>
+
 <!-- wp:template-part {"slug":"header"} /-->
 
 <!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
@@ -61,10 +67,8 @@
                 <!-- /wp:list-item -->
                 <!-- wp:list-item -->
                 <li>To send order confirmations and shipping notifications</li>
-                <!-- /wp:list-item -->
                 <!-- wp:list-item -->
                 <li>To improve our website and services</li>
-                <!-- /wp:list-item -->
                 <!-- wp:list-item -->
                 <li>To send marketing communications (with your consent)</li>
                 <!-- /wp:list-item -->
@@ -150,3 +154,5 @@
 <!-- /wp:group -->
 
 <!-- wp:template-part {"slug":"footer"} /-->
+
+<?php get_footer(); ?>

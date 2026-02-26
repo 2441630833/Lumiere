@@ -1,3 +1,9 @@
+<?php
+/*
+Template Name: Terms of Service
+*/
+get_header(); ?>
+
 <!-- wp:template-part {"slug":"header"} /-->
 
 <!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
@@ -176,3 +182,5 @@
 <!-- /wp:group -->
 
 <!-- wp:template-part {"slug":"footer"} /-->
+
+<?php get_footer(); ?>

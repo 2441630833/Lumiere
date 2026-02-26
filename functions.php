@@ -148,3 +148,46 @@ if ( ! function_exists( 'fashion_nook_remove_upsells' ) ) :
 endif;
 
 add_action( 'init', 'fashion_nook_remove_upsells' );
+
+if ( ! function_exists( 'lumiere_ensure_policy_pages' ) ) :
+	function lumiere_ensure_policy_pages() {
+		if ( ! function_exists( 'get_page_by_path' ) || ! function_exists( 'wp_insert_post' ) ) {
+			return;
+		}
+
+		$pages = array(
+			array(
+				'post_title' => 'Privacy Policy',
+				'post_name'  => 'privacy-policy',
+			),
+			array(
+				'post_title' => 'Terms of Service',
+				'post_name'  => 'terms-of-service',
+			),
+			array(
+				'post_title' => 'Refund & Returns Policy',
+				'post_name'  => 'refund-returns-policy',
+			),
+		);
+
+		foreach ( $pages as $page ) {
+			$existing = get_page_by_path( $page['post_name'] );
+			if ( $existing instanceof \WP_Post ) {
+				continue;
+			}
+
+			wp_insert_post(
+				array(
+					'post_title'   => $page['post_title'],
+					'post_name'    => $page['post_name'],
+					'post_status'  => 'publish',
+					'post_type'    => 'page',
+					'post_content' => '',
+				)
+			);
+		}
+	}
+endif;
+
+add_action( 'after_switch_theme', 'lumiere_ensure_policy_pages' );
+add_action( 'admin_init', 'lumiere_ensure_policy_pages' );
