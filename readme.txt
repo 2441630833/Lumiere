@@ -1,55 +1,79 @@
-== Fashion Nook ==
+== Lumiere ==
 
-Contributors: The Theme Nook
+Contributors: (this has been auto-generated)
+Tags: e-commerce, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, editor-style, full-site-editing, one-column, template-editing, threaded-comments, translation-ready, wide-blocks, woo-commerce
 Requires at least: 6.9
 Tested up to: 6.9
-Requires PHP: 5.7
+Stable tag: 1.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
+Lumiere is a modern WooCommerce WordPress theme designed for women's fashion brands, online boutiques, and clothing stores. 
+
+Built specifically for selling women's clothing, accessories, and lifestyle products, Lumiere combines clean design with flexible layouts to help your products stand out.
+
+Perfect for fashion boutiques, apparel shops, and style-driven brands, this theme offers beautifully designed shop pages, product layouts, and category templates optimized for WooCommerce. From new arrivals and featured collections to product detail pages and lookbook-style sections, Lumiere makes it easy to create a professional fashion store without writing code.
 
 == Description ==
 
-Fashion Nook is a modern WooCommerce WordPress theme designed for women’s fashion brands, online boutiques, and clothing stores. 
+Lumiere is a flexible, design-led WooCommerce theme built to help you create a modern, professional store without custom code. 
 
-Built specifically for selling women’s clothing, accessories, and lifestyle products, Fashion Nook combines clean design with flexible layouts to help your products stand out.
+=== Key Features ===
 
-Perfect for fashion boutiques, apparel shops, and style-driven brands, this theme offers beautifully designed shop pages, product layouts, and category templates optimized for WooCommerce. From new arrivals and featured collections to product detail pages and lookbook-style sections, Fashion Nook makes it easy to create a professional fashion store without writing code.
+* **WooCommerce Ready**: Full integration with WooCommerce for seamless e-commerce functionality
+* **Modern Block Design**: Built with WordPress block editor and full site editing
+* **Fashion-Focused Layouts**: Pre-designed templates perfect for clothing and accessory stores
+* **Responsive Design**: Looks beautiful on all devices, from desktop to mobile
+* **Customization Options**: Easy-to-use customization with WordPress customizer
+* **Fast & Lightweight**: Optimized for speed and performance
+* **SEO Friendly**: Built with best practices for search engine optimization
+
+=== Perfect For ===
+
+* Women's fashion boutiques
+* Online clothing stores
+* Accessory shops
+* Lifestyle brands
+* Fashion retailers
+
+== Installation ==
+
+1. In your WordPress admin, go to Appearance > Themes > Add New
+2. Search for "Lumiere"
+3. Click "Install" and then "Activate"
+4. Follow the setup wizard to configure your store
+
+== Frequently Asked Questions ==
+
+= Does this theme work with WooCommerce? =
+
+Yes, Lumiere is built specifically for WooCommerce and includes custom styling for all WooCommerce components.
+
+= Can I customize the colors and fonts? =
+
+Yes, the theme supports full site editing, allowing you to customize colors, fonts, and layouts using the WordPress block editor.
+
+= Is this theme mobile-friendly? =
+
+Yes, Lumiere is fully responsive and looks great on all devices.
 
 == Changelog ==
 
-= 1.0.0 =
-* Initial release
-
-= 1.0.1 =
-* Fix home template.
-
-= 1.0.2 =
-* Bump version number.
-
 = 1.1 =
-* Add admin page.
-* Fix typography style variation.
-* Fix page template with hero.
-
+* Initial release as Lumiere theme
+* Updated branding and theme information
+* Enhanced WooCommerce integration
 
 == Copyright ==
 
-Fashion Nook WordPress Theme, (C) 2026 The Theme Nook
-Fashion Nook is distributed under the terms of the GNU GPL.
+Lumiere WordPress Theme, (C) 2026 Tim
+Lumiere is distributed under the terms of the GNU GPL.
+Lumiere is based on Assembler (https://wordpress.com/themes/assembler/), (C) Automattic, [GPLv2 or later](http://www.gnu.org/licenses/gpl-2.0.html)
 
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 2 of the License, or
-(at your option) any later version.
+This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
 
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
-GNU General Public License for more details.
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
-
-Fashion Nook is based on Assembler (https://wordpress.com/themes/assembler/), (C) Automattic, [GPLv2 or later](http://www.gnu.org/licenses/gpl-2.0.html)
 
 == Fonts ==
 

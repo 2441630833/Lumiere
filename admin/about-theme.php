@@ -141,13 +141,13 @@ public function render_page() {
 		<div class="ttn-promo-layout">
 			<div class="ttn-promo-text">
 
-				<h2><?php esc_html_e( 'Thank you for choosing Fashion Nook!', $cfg['slug'] ); ?></h2>
-				<p><?php esc_html_e( 'Fashion Nook is a flexible, design-led WooCommerce theme built to help you create a modern, professional store without custom code.', $cfg['slug'] ); ?></p>
+				<h2><?php esc_html_e( 'Thank you for choosing Lumiere!', $cfg['slug'] ); ?></h2>
+				<p><?php esc_html_e( 'Lumiere is a flexible, design-led WooCommerce theme built to help you create a modern, professional store without custom code.', $cfg['slug'] ); ?></p>
 				<p><?php esc_html_e( 'Clean layouts, thoughtful typography, and seamless shopping flows give you everything you need to launch a store with confidence.', $cfg['slug'] ); ?></p>
 
-				<h3><?php esc_html_e( 'Take Fashion Nook further with a fully styled look', $cfg['slug'] ); ?></h3>
-				<p><?php esc_html_e( 'Design Packs are premium child themes built exclusively for Fashion Nook.', $cfg['slug'] ); ?></p>
-				<p><?php esc_html_e( 'While Fashion Nook gives you complete control, our curated Design Packs transform it into a beautifully cohesive brand in minutes — no tweaking, no design guesswork.', $cfg['slug'] ); ?></p>
+				<h3><?php esc_html_e( 'Take Lumiere further with a fully styled look', $cfg['slug'] ); ?></h3>
+				<p><?php esc_html_e( 'Design Packs are premium child themes built exclusively for Lumiere.', $cfg['slug'] ); ?></p>
+				<p><?php esc_html_e( 'While Lumiere gives you complete control, our curated Design Packs transform it into a beautifully cohesive brand in minutes — no tweaking, no design guesswork.', $cfg['slug'] ); ?></p>
 
 				<h3><?php esc_html_e( 'What’s included with a Design Pack', $cfg['slug'] ); ?></h3>
 				<ul class="ttn-feature-list">
@@ -222,7 +222,7 @@ endif;
 new fashion_nook_theme_admin_page( array(
     'prefix'    => 'fashion_nook',
     'slug'      => 'fashion-nook',
-    'name'      => is_child_theme() ? wp_get_theme()->get( 'Name' ) : 'Fashion Nook',
+    'name'      => is_child_theme() ? wp_get_theme()->get( 'Name' ) : 'Lumiere',
     'cap'       => 'edit_theme_options',
     'pro_url_1'   => 'https://thethemenook.com/products/solana/?utm_source=wpadmin&utm_medium=upgrade&utm_campaign=fashion_nook',
     'pro_url_2'   => 'https://thethemenook.com/products/solmare/?utm_source=wpadmin&utm_medium=upgrade&utm_campaign=fashion_nook',

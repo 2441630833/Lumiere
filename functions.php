@@ -1,11 +1,11 @@
 <?php
 /**
- * Fashion Nook functions and definitions
+ * Lumiere functions and definitions
  *
  * @link https://developer.wordpress.org/themes/basics/theme-functions/
  *
- * @package Fashion Nook
- * @since Fashion Nook 1.0
+ * @package Lumiere
+ * @since Lumiere 1.0
  */
 
 declare( strict_types = 1 );
@@ -48,7 +48,7 @@ if ( ! function_exists( 'fashion_nook_setup' ) ) :
 	/**
 	 * Sets up theme defaults and registers support for various WordPress features.
 	 *
-	 * @since Fashion Nook 1.0
+	 * @since Lumiere 1.0
 	 *
 	 * @return void
 	 */
@@ -80,7 +80,7 @@ if ( ! function_exists( 'fashion_nook_styles' ) ) :
 	/**
 	 * Enqueue styles.
 	 *
-	 * @since Fashion Nook 1.0
+	 * @since Lumiere 1.0
 	 *
 	 * @return void
 	 */
@@ -137,7 +137,7 @@ if ( ! function_exists( 'fashion_nook_remove_upsells' ) ) :
 	/**
 	 * Remove upsells from product description.
 	 *
-	 * @since Fashion Nook 1.0
+	 * @since Lumiere 1.0
 	 *
 	 * @return void
 	 */
