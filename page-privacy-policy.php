@@ -25,7 +25,7 @@ get_header(); ?>
             <!-- /wp:paragraph -->
             
             <!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.6"}}} -->
-            <p style="line-height:1.6">Lumière Atelier ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website and make purchases from our store.</p>
+            <p style="line-height:1.6">Lumière ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website and make purchases from our store.</p>
             <!-- /wp:paragraph -->
             
             <!-- wp:heading {"level":2,"style":{"spacing":{"margin":{"top":"40px","bottom":"20px"}}}} -->

@@ -25,7 +25,7 @@ get_header(); ?>
             <!-- /wp:paragraph -->
             
             <!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.6"}}} -->
-            <p style="line-height:1.6">Welcome to Lumière Atelier. These Terms of Service ("Terms") govern your use of our website and purchase of products from our store. By accessing our website or making a purchase, you agree to be bound by these Terms.</p>
+            <p style="line-height:1.6">Welcome to Lumière. These Terms of Service ("Terms") govern your use of our website and purchase of products from our store. By accessing our website or making a purchase, you agree to be bound by these Terms.</p>
             <!-- /wp:paragraph -->
             
             <!-- wp:heading {"level":2,"style":{"spacing":{"margin":{"top":"40px","bottom":"20px"}}}} -->
@@ -102,7 +102,7 @@ get_header(); ?>
             <!-- /wp:heading -->
             
             <!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.6"}}} -->
-            <p style="line-height:1.6">All content on this website, including but not limited to text, graphics, logos, images, and software, is the property of Lumière Atelier and is protected by intellectual property laws.</p>
+            <p style="line-height:1.6">All content on this website, including but not limited to text, graphics, logos, images, and software, is the property of Lumière and is protected by intellectual property laws.</p>
             <!-- /wp:paragraph -->
             
             <!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.6"}}} -->
@@ -139,7 +139,7 @@ get_header(); ?>
             <!-- /wp:heading -->
             
             <!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.6"}}} -->
-            <p style="line-height:1.6">In no event shall Lumière Atelier be liable for any indirect, incidental, special, or consequential damages arising out of or in connection with your use of our website or purchase of our products.</p>
+            <p style="line-height:1.6">In no event shall Lumière be liable for any indirect, incidental, special, or consequential damages arising out of or in connection with your use of our website or purchase of our products.</p>
             <!-- /wp:paragraph -->
             
             <!-- wp:heading {"level":2,"style":{"spacing":{"margin":{"top":"40px","bottom":"20px"}}}} -->
@@ -147,7 +147,7 @@ get_header(); ?>
             <!-- /wp:heading -->
             
             <!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.6"}}} -->
-            <p style="line-height:1.6">You agree to indemnify and hold Lumière Atelier harmless from any claims, damages, or expenses arising from your breach of these Terms or your use of our website.</p>
+            <p style="line-height:1.6">You agree to indemnify and hold Lumière harmless from any claims, damages, or expenses arising from your breach of these Terms or your use of our website.</p>
             <!-- /wp:paragraph -->
             
             <!-- wp:heading {"level":2,"style":{"spacing":{"margin":{"top":"40px","bottom":"20px"}}}} -->

@@ -25,7 +25,7 @@ get_header(); ?>
             <!-- /wp:paragraph -->
             
             <!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.6"}}} -->
-            <p style="line-height:1.6">At Lumière Atelier, we want you to be completely satisfied with your purchase. If you're not happy with your order, we're here to help. This Refund & Returns Policy outlines our return and refund procedures.</p>
+            <p style="line-height:1.6">At Lumière, we want you to be completely satisfied with your purchase. If you're not happy with your order, we're here to help. This Refund & Returns Policy outlines our return and refund procedures.</p>
             <!-- /wp:paragraph -->
             
             <!-- wp:heading {"level":2,"style":{"spacing":{"margin":{"top":"40px","bottom":"20px"}}}} -->
